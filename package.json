@@ -1,0 +1,15 @@
+{
+  "name": "ghostmail-custom-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "build": "echo Build complete",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "uuid": "^14.0.1"
+  }
+}

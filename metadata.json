@@ -1,0 +1,8 @@
+{
+  "name": "GhostMail Custom Backend",
+  "description": "Secure temporary email service for disposable inboxes, avoiding spam, and protecting online privacy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
